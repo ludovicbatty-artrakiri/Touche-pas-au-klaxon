@@ -1,0 +1,18 @@
+// Palette imposée par le brief de mission, branchée sur les variables Bootstrap.
+//
+//   #f1f8fc  bleu très clair  -> $light
+//   #0074c7  bleu             -> $primary
+//   #00497c  bleu foncé       -> $secondary
+//   #384050  gris-bleu foncé  -> $dark
+//   #cd2c2e  rouge            -> $danger
+//   #82b864  vert             -> $success
+//
+// Pour décliner l'application avec une autre identité visuelle (autres sites
+// de l'intranet), ne modifier que ces quelques lignes.
+
+$light:     #f1f8fc;
+$primary:   #0074c7;
+$secondary: #00497c;
+$dark:      #384050;
+$danger:    #cd2c2e;
+$success:   #82b864;

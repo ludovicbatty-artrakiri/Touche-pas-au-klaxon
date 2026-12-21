@@ -1,0 +1,90 @@
+// Styles propres à l'application. N'utiliser que des variables Bootstrap
+// (pas de code couleur en dur) afin de garder la palette paramétrable.
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: $body-bg;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.app-header {
+  border: $border-width solid $dark;
+  border-radius: $border-radius-xl;
+  background-color: $light;
+}
+
+.app-header .navbar-brand {
+  font-weight: $font-weight-semibold;
+  color: $dark;
+}
+
+.app-footer {
+  flex-shrink: 0;
+  color: $dark;
+}
+
+// Tableaux de trajets / listes d'administration
+.table-app {
+  border-radius: $border-radius-lg;
+  overflow: hidden;
+
+  thead th {
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  tbody td {
+    text-align: center;
+    vertical-align: middle;
+  }
+
+  .col-actions {
+    white-space: nowrap;
+  }
+}
+
+// Icônes d'action (œil, crayon, corbeille) : boutons sans fond
+.btn-icon {
+  padding: 0 $spacer * .15;
+  line-height: 1;
+  border: 0;
+  background: transparent;
+  color: $dark;
+
+  &:hover,
+  &:focus {
+    color: $primary;
+  }
+
+  &.btn-icon-danger:hover,
+  &.btn-icon-danger:focus {
+    color: $danger;
+  }
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+  vertical-align: -.125em;
+}
+
+// Carte de tableau de bord administrateur
+.card-dashboard {
+  border-color: $secondary;
+
+  .card-header {
+    background-color: $secondary;
+    color: $light;
+  }
+}
