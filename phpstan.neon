@@ -1,0 +1,10 @@
+# Analyse statique : composer phpstan   (vendor/bin/phpstan analyse)
+parameters:
+    level: 8
+    paths:
+        - src
+        - config
+        - public
+        - tests
+    excludePaths:
+        - tests/smoke.sh
